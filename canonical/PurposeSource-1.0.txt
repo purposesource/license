@@ -3,8 +3,6 @@ https://purposesource.org
 
 Summary
 
-This summary is not part of the licence terms; the terms below govern.
-
 This software works like open source, except that large commercial
 organizations need to support charity to use it. Anyone may use, change and
 share it under this licence. It is free forever for personal use, smaller
@@ -38,6 +36,8 @@ after it ends. Four years after each part first becomes public under this
 licence, it is also licensed under Apache-2.0. Your own software stays yours:
 no source disclosure or relicensing, and no audits under these terms. When you
 share this software, keep this licence and the notices that came with it.
+
+This summary is governed by the licence terms below.
 
 1. Purpose Notice
 
