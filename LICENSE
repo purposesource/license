@@ -3,33 +3,36 @@ https://purposesource.org
 
 Summary
 
-This software works like open source, except that large commercial
-organizations need to support charity to use it. Anyone may use, change and
-share it under this licence. It is free forever for personal use, smaller
-organizations, non-profits, public schools, universities and public bodies in
-their own work. Purpose Source's goal is to extend the benefit of the
-maintainers' and contributors' work beyond the code itself. Authors keep their
-copyright, maintainers keep control, and both maintainers and contributors can
-help choose the charities their work supports.
+This software works like open source, but large commercial organizations need
+to support charity to use it. Anyone may use, change and share it under this
+licence. It is free forever for personal use, smaller organizations,
+non-profits, public schools, universities and public bodies in their own work.
+Purpose Source's goal is to extend the benefit of the maintainers' and
+contributors' work beyond the code itself by raising money for charity.
+Authors keep their copyright, maintainers keep control. Both maintainers and
+contributors can help choose the charities their work supports, and receive
+charitable certificates for their past and future work to share on CVs,
+portfolios and professional profiles.
 
-The Purpose Source Association handles the fees, the contracts with buyers and
-the licence itself, so maintainers never have to deal with payments or buyer
-contracts. It publishes every amount it passes on, and it recognizes their
-contribution with certificates to share on CVs, portfolios and professional
-profiles.
+The Purpose Source Association handles the contracts with buyers and their
+fees, and carries all the legal responsibility for that work. Only the
+Association is bound by those contracts, so maintainers never have to deal
+with payments or buyer contracts. It publishes every amount it passes on, and
+it recognizes their contribution with certificates.
 
-Large organizations do this through a published fee for this project or one
-annual Pass covering all software under this licence. The Association forwards
-100% of the net proceeds to the listed charities after published, capped
-costs. Maintainers can also exempt any organizations they choose from paying,
-by granting them free waivers for as long as they choose.
+Large organizations have to support charity through a published fee for this
+project or one annual Pass covering all software under this licence. The
+Association forwards 100% of the net proceeds to the listed charities after
+published, capped costs. Maintainers can also exempt any organizations they
+choose from paying, by granting them free waivers for as long as they choose.
 
-"Large" means a group with at least 100 people, or at least USD 1 million in
-revenue in its last completed year. Even large organizations can evaluate it,
-review its security and contribute to it for free, outside production and
-without offering its functionality to others. A large organization has sixty
-days from the day it needs a fee or waiver to arrange one, and needs none
-while its written request for one awaits the Association's answer.
+"Large organization" means a group with at least 100 people, or at least
+USD 1 million in revenue in its last completed year. Even large organizations
+can contribute to this software, evaluate it and review its security for free,
+outside production and without offering its functionality to others. A large
+organization has sixty days from the day it needs a fee or waiver to arrange
+one, and needs none while its written request for one awaits the Association's
+answer.
 
 Code covered by a fee or waiver remains the organization's to use for good
 after it ends. Four years after each part first becomes public under this
@@ -39,12 +42,11 @@ share this software, keep this licence and the notices that came with it.
 
 This summary is governed by the licence terms below.
 
-1. Purpose Notice
+1. Steward and Registry
 
 These lines are part of the licence text, identical in every copy:
 
-Steward:         Purpose Source Association (the Association)
-Seat:            Aarau, Switzerland
+Steward:         Purpose Source Association, Switzerland (the Association)
 Registry:        https://purposesource.org/registry
 Canonical text:  https://purposesource.org/license/PurposeSource-1.0.txt
 
