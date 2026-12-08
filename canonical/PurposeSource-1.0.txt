@@ -3,9 +3,9 @@ https://purposesource.org
 
 Summary
 
-This software works like open source, but large commercial organizations need
-to support charity to use it. Anyone may use, change and share it under this
-licence. It is free forever for personal use, smaller organizations,
+This software works like open source, but only large commercial organizations
+need to support charity to use it. Anyone may use, change and share it under
+this licence. It is free forever for personal use, smaller organizations,
 non-profits, public schools, universities and public bodies in their own work.
 Purpose Source's goal is to extend the benefit of the maintainers' and
 contributors' work beyond the code itself by raising money for charity.
