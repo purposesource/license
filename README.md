@@ -9,9 +9,11 @@ You may use, modify and share this software for free, much as under Apache-2.0. 
 
 ## Using it
 
-1. Copy [`LICENSE`](LICENSE) into the root of your repository, unchanged.
+1. Copy [`LICENSE`](LICENSE) into the root of your repository, unchanged. If your project already has a licence, first move its text, word for word, to `NOTICE`.
 2. Mark your source files with `SPDX-License-Identifier: LicenseRef-PurposeSource-1.0`.
 3. Put your project's own copyright notice outside `LICENSE`: in a `NOTICE` file (for example `Copyright 2026 Jane Doe and contributors`), or as `SPDX-FileCopyrightText` in your files' headers or in `REUSE.toml`. The `Licence text copyright` line at the end of `LICENSE` is the Association's, for the licence text only.
+
+You do not need to register or sign anything. The [adoption guide](https://purposesource.org/docs/adoption) has the licence line for npm, NuGet, PyPI and crates.io.
 
 The summary at the top of the licence says what it means in plain words; the terms below it govern.
 
@@ -27,4 +29,4 @@ It holds the published text and nothing else. Version 1.0 was published on 1 Oct
 
 ---
 
-Kept by the [Purpose Source Association](https://purposesource.org/about), Switzerland. If something here is wrong or unclear, please open an issue.
+Kept by the [Purpose Source Association](https://purposesource.org/about), Switzerland. If something here is wrong or unclear, please open an issue. For a security hole, write to security@purposesource.org instead.
